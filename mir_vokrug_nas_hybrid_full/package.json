@@ -1,0 +1,10 @@
+{
+  "name": "mir-vokrug-nas-hybrid-full",
+  "version": "1.0.0",
+  "description": "Полноценный сайт школьного туристического клуба «Мир вокруг нас»: гибрид дизайнов 1 и 3",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT"
+}
